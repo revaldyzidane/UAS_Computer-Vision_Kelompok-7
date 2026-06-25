@@ -1,0 +1,4 @@
+Data,Accuracy,Precision,Recall,F1 Score
+paper,0.984,0.9856,0.9648,0.9751
+rock,0.9908,0.9796,0.9931,0.9863
+scissors,0.9931,0.9868,0.9933,0.99

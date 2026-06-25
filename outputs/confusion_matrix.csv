@@ -1,0 +1,4 @@
+,Predicted paper,Predicted rock,Predicted scissors
+Actual paper,138,1,3
+Actual rock,1,144,0
+Actual scissors,0,0,150
